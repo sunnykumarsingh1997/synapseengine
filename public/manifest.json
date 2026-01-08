@@ -1,0 +1,21 @@
+{
+  "name": "SynapseEngine OÜ",
+  "short_name": "SynapseEngine",
+  "description": "Estonian digital services company - software development, e-commerce, automation, and consulting",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0F766E",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ]
+}
